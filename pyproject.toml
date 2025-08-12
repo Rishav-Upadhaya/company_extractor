@@ -1,0 +1,15 @@
+[project]
+name = "assignement"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "dotenv>=0.9.9",
+    "langchain>=0.3.27",
+    "langchain-community>=0.3.27",
+    "langchain-google-genai>=2.1.9",
+    "openai>=1.99.6",
+    "pydantic>=2.11.7",
+    "python-dateutil>=2.9.0.post0",
+]
