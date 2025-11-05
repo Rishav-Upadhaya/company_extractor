@@ -1,5 +1,5 @@
 
-# **Company Information Extraction System**
+# **Information Extraction Agent**
 
 ## **Overview**
 
